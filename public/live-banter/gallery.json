@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-05-31T15:29:22.556Z",
+  "totalCards": 1,
+  "cards": [
+    {
+      "cardId": "6d2da293-5b19-4f59-9715-613887696ea3",
+      "filename": "2026-05-31T15-29-22-514Z_WICKET.png",
+      "url": "/live-banter/2026-05-31T15-29-22-514Z_WICKET.png",
+      "flashpointType": "WICKET",
+      "headline": "TIMBER! THE STUMPS ARE OBLITERATED",
+      "wittyCritique": "He swung so hard the bat nearly went for six too. The stumps filed a missing persons report.",
+      "emotionScore": 9.2,
+      "accentHex": "#ff4d6d",
+      "over": 14,
+      "ball": 2,
+      "matchId": "TEST-001",
+      "createdAt": "2026-05-31T15:29:22.556Z"
+    }
+  ]
+}
